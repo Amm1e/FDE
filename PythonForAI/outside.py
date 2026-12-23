@@ -1,0 +1,1 @@
+print("this file is run form outside the fde folder")
